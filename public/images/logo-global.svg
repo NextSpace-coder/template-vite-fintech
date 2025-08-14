@@ -1,0 +1,8 @@
+<svg width="95" height="20" xmlns="http://www.w3.org/2000/svg">
+  <g fill="none" fill-rule="evenodd">
+    <path d="M0 0h95v20H0z"/>
+    <text font-family="Arial-BoldMT, Arial" font-size="14" font-weight="bold" fill="#6B7280">
+      <tspan x="0" y="15">GLOBAL</tspan>
+    </text>
+  </g>
+</svg>

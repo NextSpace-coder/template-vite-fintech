@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ported utilities from Next template */
+.h1 { @apply text-5xl font-bold; }
+.h2 { @apply text-4xl font-bold; }
+.h3 { @apply text-3xl font-bold; }
+.h4 { @apply text-2xl font-bold; }
+@media (min-width: 768px) {
+  .h1 { @apply text-6xl; }
+  .h2 { @apply text-5xl; }
+  .h3 { @apply text-4xl; }
+}
+
+.btn, .btn-sm { @apply text-[15px] font-[550] inline-flex items-center justify-center rounded-full leading-5 whitespace-nowrap transition duration-150 ease-in-out; }
+.btn { @apply px-5 py-2.5; }
+.btn-sm { @apply px-4 py-2; }
+
+/* Forms */
+.form-input, .form-textarea, .form-multiselect, .form-select, .form-checkbox, .form-radio { @apply border border-slate-200 rounded-sm focus:ring-0 focus:ring-offset-0; }
+.form-input, .form-textarea, .form-multiselect, .form-select { @apply bg-white text-sm px-3 py-2 focus:border-blue-500 focus:ring-2 focus:ring-blue-200; }
+.form-input, .form-textarea { @apply placeholder-slate-400; }
+.form-select { @apply pr-10; }
+.form-checkbox, .form-radio { @apply text-blue-500 checked:bg-blue-500 checked:border-transparent focus-visible:border-blue-500 focus-visible:ring-2 focus-visible:ring-blue-200; }
+.form-checkbox { @apply rounded-[2px]; }
+
+/* No scrollbar */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Tailwind v3 base border compatibility */
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button { border-color: var(--color-gray-200, currentColor); }
+}
+
+/* AOS distance tweaks */
+@media screen {
+  html:not(.no-js) body [data-aos=fade-up] { transform: translate3d(0, 16px, 0); }
+  html:not(.no-js) body [data-aos=fade-down] { transform: translate3d(0, -16px, 0); }
+  html:not(.no-js) body [data-aos=fade-right] { transform: translate3d(-16px, 0, 0); }
+  html:not(.no-js) body [data-aos=fade-left] { transform: translate3d(16px, 0, 0); }
+  html:not(.no-js) body [data-aos=fade-up-right] { transform: translate3d(-16px, 16px, 0); }
+  html:not(.no-js) body [data-aos=fade-up-left] { transform: translate3d(16px, 16px, 0); }
+  html:not(.no-js) body [data-aos=zoom-in-up] { transform: translate3d(0, 16px, 0) scale(.6); }
+  html:not(.no-js) body [data-aos=zoom-in-left] { transform: translate3d(16px, 0, 0) scale(.6); }
+  html:not(.no-js) body [data-aos=zoom-out-up] { transform: translate3d(0, 16px, 0) scale(1.2); }
+  html:not(.no-js) body [data-aos=zoom-out-left] { transform: translate3d(16px, 0, 0) scale(1.2); }
+}
+
+/* Typography helpers */
+.prose a { @apply text-blue-500 font-[550] no-underline hover:underline; }
+
+/* Aspekta font faces and helper class */
+@font-face {
+  font-family: 'Aspekta';
+  src: url('/fonts/Aspekta-350.woff2') format('woff2');
+  font-weight: 350;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Aspekta';
+  src: url('/fonts/Aspekta-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Aspekta';
+  src: url('/fonts/Aspekta-450.woff2') format('woff2');
+  font-weight: 450;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Aspekta';
+  src: url('/fonts/Aspekta-500.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Aspekta';
+  src: url('/fonts/Aspekta-550.woff2') format('woff2');
+  font-weight: 550;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Aspekta';
+  src: url('/fonts/Aspekta-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+.font-aspekta { font-family: 'Aspekta', sans-serif; }
